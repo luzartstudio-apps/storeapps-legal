@@ -53,5 +53,8 @@ Privacy policies:
 - [NetWatch](netwatch-privacy)
 - [VietScribe](vietscribe-privacy)
 - [ScreenRec](screenrec-privacy)
+- [ScreenDim](screendim-privacy)
+- [CursorMaker](cursormaker-privacy)
+- [TrackView](trackview-privacy)
 
 Contact: luzartstudio.apps.support@gmail.com
