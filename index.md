@@ -56,5 +56,11 @@ Privacy policies:
 - [ScreenDim](screendim-privacy)
 - [CursorMaker](cursormaker-privacy)
 - [TrackView](trackview-privacy)
+- [PhotoSort](photosort-privacy)
+- [NotchBar](notchbar-privacy)
+- [TaskMeter](taskmeter-privacy)
+- [TapeCalc](tapecalc-privacy)
+- [SwfPlay](swfplay-privacy)
+- [EdiView](ediview-privacy)
 
 Contact: luzartstudio.apps.support@gmail.com
