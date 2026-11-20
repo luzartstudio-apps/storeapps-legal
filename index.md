@@ -62,5 +62,7 @@ Privacy policies:
 - [TapeCalc](tapecalc-privacy)
 - [SwfPlay](swfplay-privacy)
 - [EdiView](ediview-privacy)
+- [QrSnap](qrsnap-privacy)
+- [TrayCal](traycal-privacy)
 
 Contact: luzartstudio.apps.support@gmail.com
