@@ -1,6 +1,6 @@
 # HushMic — Privacy Policy
 
-_Last updated: October 22, 2026_
+_Last updated: December 23, 2026_
 
 HushMic ("the app") is a Windows app that mutes and unmutes your microphones with a keyboard shortcut.
 
@@ -10,7 +10,7 @@ HushMic ("the app") is a Windows app that mutes and unmutes your microphones wit
 
 **Speakers (Pro):** if you switch speakers or headphones, the app changes the Windows default playback device. Nothing else about your audio is read or changed.
 
-**Keyboard:** the shortcut is registered with Windows as a hotkey. The app is only told when that exact shortcut is pressed; it does not see anything else you type.
+**Keyboard:** your shortcuts are registered with Windows as hotkeys. The app is only told when one of those exact shortcuts is pressed; it does not see anything else you type. If you use hold to talk (Pro), then while you hold that shortcut the app checks whether those same keys are still down, so it can mute again when you let go. If Windows hides those keys, the app checks whether the app in front runs as administrator, only to tell you why hold to talk does not work there; nothing about that app is saved or sent.
 
 **Local data:** your shortcut, display options and a small diagnostic log (app start and mute/unmute events) are stored in your Windows user profile (AppData). Uninstalling the app removes this data.
 
