@@ -1,6 +1,6 @@
 # Sealwell — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 23, 2026_
 
 Sealwell ("the app") is a Windows app that encrypts folders you choose into password-protected vault files and restores them when you provide the password.
 
@@ -12,7 +12,7 @@ Sealwell ("the app") is a Windows app that encrypts folders you choose into pass
 
 **Network:** the app does not need an internet connection to work and does not send your data anywhere. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores its settings and a small diagnostic log in your Windows user profile (AppData). Settings include the locations of vaults you have opened and not yet locked again, so the app can offer "Lock again", and the choices you made. Uninstalling the app removes them. The log never contains file names, passwords or file contents.
+**Local data:** the app stores its settings and a small diagnostic log in your Windows user profile (AppData). Settings include the locations of vaults you have opened and not yet locked again, with a short identification code calculated from the unencrypted header of each vault file (not from your password or your files), so the app can offer "Lock again" and notice when a vault has been replaced; the locations of temporary files it is working on, so they can be removed if the app is closed partway; and the choices you made. Uninstalling the app removes them. The log never contains file names, passwords or file contents.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
