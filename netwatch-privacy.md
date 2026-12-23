@@ -1,6 +1,6 @@
 # Blipwell — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 23, 2026_
 
 Blipwell ("the app") is a Windows app that checks your internet connection every few seconds and keeps a timed log of every drop, with whether the cause was your home network, your internet provider or DNS.
 
@@ -14,7 +14,7 @@ Blipwell ("the app") is a Windows app that checks your internet connection every
 
 Like any ping, these packets let the receiving servers see your public IP address. They carry no other information about you or your PC. The app sends nothing else and does not contact any server of ours.
 
-**Your data:** the history of checks (per-minute counts and latency) and of drops (start, end, length, cause, and the route trace if any) is stored only on your device, in the app's folder in your Windows user profile (AppData). The free version shows the last 7 days and automatically deletes files older than 30 days; with Pro, history is kept until you delete it. You can delete all history at any time in Settings. Reports (PDF or CSV) are saved only where you choose and are never sent anywhere by the app.
+**Your data:** the history of checks (per-minute counts and latency) and of drops (start, end, length, cause, and the route trace if any) is stored only on your device, in the app's folder in your Windows user profile (AppData). The free version shows the last 7 days and automatically deletes files older than 365 days; with Pro, history is kept until you delete it. A weekly summary notification is made on your device from this history; you can turn it off in Settings. You can delete all history at any time in Settings. Reports (PDF or CSV) are saved only where you choose and are never sent anywhere by the app.
 
 **Your files:** the app does not read your files, contacts or calendar. It only writes the report files you ask for.
 
