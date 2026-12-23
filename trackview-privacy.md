@@ -1,6 +1,6 @@
 # Altiplot — Privacy Policy
 
-_Last updated: November 17, 2026_
+_Last updated: December 23, 2026_
 
 Altiplot ("the app") is a Windows app for viewing and editing GPX, KML and KMZ track files that are already on your computer, on a map.
 
@@ -17,7 +17,7 @@ Altiplot ("the app") is a Windows app for viewing and editing GPX, KML and KMZ t
 
 Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores the following in your Windows user profile (AppData), only on this PC: its settings, the map tile cache described above, a small diagnostic log and, in Pro, the map places you choose to save (a name, a position and a zoom level). Uninstalling the app removes all of it. The log never contains file names, folder paths, track points, place names or coordinates: only counts, sizes, durations and error types.
+**Local data:** the app stores the following in your Windows user profile (AppData), only on this PC: its settings, the list of recently opened files (the folder path and name of the last 10 files, so you can open them again from the start screen), how many free conversions were used today, the map tile cache described above, a small diagnostic log and, in Pro, the map places you choose to save (a name, a position and a zoom level). "Clear list" on the start screen removes the recent files list; the files themselves are not touched. Uninstalling the app removes all of it. The log never contains file names, folder paths, track points, place names or coordinates: only counts, sizes, durations and error types.
 
 **Location:** the app does not use your location. The positions it shows come only from the files you open.
 
