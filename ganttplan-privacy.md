@@ -1,6 +1,6 @@
 # Spanplot — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 24, 2026_
 
 Spanplot ("the app") is a Windows app for building Gantt charts: you enter your own tasks, dates and dependencies and print or export the schedule.
 
@@ -12,7 +12,7 @@ Spanplot ("the app") is a Windows app for building Gantt charts: you enter your 
 
 **Network:** the app does not need or use an internet connection. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores its settings, a temporary copy of your unsaved changes (deleted when you save or discard them) and a small diagnostic log in your Windows user profile (AppData). Uninstalling the app removes them. Your .gantt files are not removed. The log never contains task names, file names or folder paths: only counts and error codes.
+**Local data:** the app stores its settings, a short list of the projects you opened or saved recently (their names and locations on your PC, which you can clear on the start screen), a temporary copy of your unsaved changes (deleted when you save or discard them) and a small diagnostic log in your Windows user profile (AppData). Uninstalling the app removes them. Your .gantt files are not removed. The log never contains task names, file names or folder paths: only counts and error codes.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
