@@ -1,12 +1,12 @@
 # Toonwell — Privacy Policy
 
-_Last updated: November 17, 2026_
+_Last updated: December 23, 2026_
 
 Toonwell ("the app") is a Windows app that opens .swf files saved on your PC (games, cartoons and e-learning lessons) and plays them offline, with an optional library of your .swf folders.
 
 **What we collect:** nothing. The app does not collect, store, transmit or sell personal information. It has no account system, no analytics and no advertising.
 
-**Your files:** the app reads only the .swf files you open (with the Open button, by dragging them in, with "Open with" in File Explorer, or from your library) and, if you use the Pro library, lists the .swf files inside the folders you add. Files are read into memory and played on your PC; they are never uploaded or copied anywhere. The app never changes, moves or deletes your .swf files. It writes new files only when you ask it to: a PNG picture of the current frame (saved in Pictures\Toonwell) and a game-save backup file (saved where you choose).
+**Your files:** the app reads only the .swf files you open (with the Open button, by dragging them in, with "Open with" in File Explorer, or from your library) and, if you use the library, lists the .swf files inside the folders you add. Files are read into memory and played on your PC; they are never uploaded or copied anywhere. The app never changes, moves or deletes your .swf files. It writes new files only when you ask it to: a PNG picture of the current frame (saved in Pictures\Toonwell) and a game-save backup file (saved where you choose).
 
 **No internet access for .swf files:** .swf files can contain code that tries to reach the internet, open web pages or read other files. The built-in player blocks all of it: it runs inside the app with no network access, web links and new windows from a file are not opened, downloads are refused, and a file can only reach the player's own resources and itself — not other files on your PC.
 
