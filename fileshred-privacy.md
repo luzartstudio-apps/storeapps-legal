@@ -1,6 +1,6 @@
 # Wipewell — Privacy Policy
 
-_Last updated: November 9, 2026_
+_Last updated: December 24, 2026_
 
 Wipewell ("the app") is a Windows app that permanently deletes the files and folders you choose by overwriting their contents before deleting them, and (Pro) overwrites the free space of a drive.
 
@@ -10,7 +10,7 @@ Wipewell ("the app") is a Windows app that permanently deletes the files and fol
 
 **Free space wiping (Pro):** when you choose a drive, the app writes temporary files filled with random data into its own hidden folder on that drive (on the drive that holds your user profile, inside the app's data folder), then deletes them. It never reads or changes your other files. If the app is closed unexpectedly, it removes any leftover temporary files the next time it starts.
 
-**Deletion reports (Pro):** if you save a report, it is written only to the place you choose. It contains the date, the method used and the names and locations of the items you deleted or that were skipped. The app does not keep a copy.
+**Deletion reports (Pro):** if you save a report, it is written, as a PDF or text file, only to the place you choose. It contains the date, the method used, the names, locations and sizes of the items you deleted or that were skipped (including files inside folders), and the type of drive they were on. The app does not keep a copy.
 
 **Limits you should know:** on SSDs, USB drives and memory cards, the drive's own wear leveling and TRIM can keep old copies of data in areas no app can reach; using BitLocker (device encryption) protects against this. Files in OneDrive or other cloud-synced folders may still have copies or older versions in the cloud, and network drives may keep their own copies. File system journals, restore points and backups made by other software are not affected by the app.
 
