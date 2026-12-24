@@ -1,6 +1,6 @@
 # Tapewell — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 23, 2026_
 
 Tapewell ("the app") is a Windows app that records your screen — the full screen, one window or an area you choose — together with your PC's sound and your microphone, and saves the recording as an MP4 video on your PC. In "Audio only" mode it records only the sound (no screen) and saves an M4A audio file.
 
@@ -21,7 +21,9 @@ Tapewell ("the app") is a Windows app that records your screen — the full scre
 
 **Network:** the app does not need an internet connection and does not connect to any online service of ours. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Recording other people:** a recording can contain other people's voices, faces and messages, for example in a video call. That content stays on your PC and is never shared with us. Recording laws differ by place, and in many places everyone must agree before a conversation is recorded. Please only record content you have the right to record, and tell people when you record a call. While recording, the app always shows a red dot in the notification area and a control bar on screen; it has no hidden recording mode and never starts recording on its own when you sign in. This is not legal advice.
+**Recording other people:** a recording can contain other people's voices, faces and messages, for example in a video call. That content stays on your PC and is never shared with us. Recording laws differ by place, and in many places everyone must agree before a conversation is recorded. Please only record content you have the right to record, and tell people when you record a call. While recording, the app always shows a red dot in the notification area and a control bar on screen; it has no hidden recording mode. This is not legal advice.
+
+**Opening with Windows:** this is off unless you turn on "Open with Windows" in Settings. When it is on, the app starts when you sign in and waits in the notification area, and closing its window keeps it there until you choose Exit in its tray menu. Signing in never starts a recording: the app records only when you start it, or at a time you scheduled yourself. You can turn this off in the app or in Windows Settings > Apps > Startup.
 
 **Uninstalling** the app removes its settings, recent list, recovery notes and log. Your recordings in your chosen folder are kept; delete them yourself if you no longer need them.
 
