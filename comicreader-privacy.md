@@ -1,12 +1,12 @@
 # Panelwell — Privacy Policy
 
-_Last updated: November 9, 2026_
+_Last updated: December 24, 2026_
 
 Panelwell ("the app") is a Windows app for reading comic books and manga that are already on your computer (CBZ, CBR, CB7, CBT, ZIP, RAR, 7Z, PDF and folders of images).
 
 **What we collect:** nothing. The app does not collect, store, transmit or sell personal information. It has no account system, no analytics and no advertising.
 
-**Your files:** the app only opens the files and folders you choose, drag in, open with it, or add as library folders. They are read only on your device and are never changed, moved or uploaded. To show your library, the app looks through the library folders you added for comic files and folders of images. Some archives (for example most CB7/7z files) are unpacked page by page into a temporary folder inside the app's own data folder while the book is open; that folder is deleted when you close the book (or the next time the app starts). The optional scan cleanup in Pro only changes how pages look on screen, never the files.
+**Your files:** the app only opens the files and folders you choose, drag in, open with it, or add as library folders. They are read only on your device and are never changed, moved or uploaded. To show your library, the app looks through the library folders you added for comic files and folders of images. Some archives (for example most CB7/7z files) are unpacked page by page into a temporary folder inside the app's own data folder while the book is open; that folder is deleted when you close the book (or the next time the app starts). When you reach the last page of a book, the app looks at the names of the files in the same folder to offer the next one. The optional scan cleanup only changes how pages look on screen, never the files.
 
 **Network:** the app does not need an internet connection and does not send anything over the network. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
