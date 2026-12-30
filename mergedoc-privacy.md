@@ -1,6 +1,6 @@
 # Rosterwell — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 30, 2026_
 
 Rosterwell ("the app") is a Windows mail merge app: you open a spreadsheet and design one page, and the app creates PDF documents such as certificates, invitations or name badges from each row.
 
@@ -10,7 +10,7 @@ Rosterwell ("the app") is a Windows mail merge app: you open a spreadsheet and d
 
 **Network:** the app does not need or use an internet connection. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
-**Local data:** the app stores its settings, your page designs (including any text you typed into them and a copy of the background images you chose) and a small diagnostic log in your Windows user profile (AppData). The contents of your spreadsheet are not saved there. Uninstalling the app removes all of this. The log never contains file names, folder paths or the contents of your files: only counts and error codes.
+**Local data:** the app stores its settings, your page designs (including any text you typed into them and a copy of the background images you chose), the location of the last spreadsheet you opened and the name of the sheet you used in it, so that you can open it again with one click, and a small diagnostic log in your Windows user profile (AppData). The contents of your spreadsheet are not saved there. Uninstalling the app removes all of this. The log never contains file names, folder paths or the contents of your files: only counts and error codes.
 
 **Children:** the app does not knowingly collect information from anyone, including children.
 
