@@ -1,6 +1,6 @@
 # Ladlewell — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 30, 2026_
 
 Ladlewell ("the app") is a Windows recipe and food cost calculator: you type in ingredients and what you paid for them, build recipes, and the app calculates cost per serving and a suggested menu price. It calculates costs only and gives no nutrition or health information and no tax advice.
 
@@ -8,7 +8,7 @@ Ladlewell ("the app") is a Windows recipe and food cost calculator: you type in 
 
 **Your recipe data:** everything you enter (ingredient names, prices, pack sizes, waste percentages, recipes, servings, menu prices and the price history the app keeps when you change a price) is saved only on this PC, in your Windows user profile (AppData).
 
-**Files you choose:** the app writes a file only when you ask it to export to Excel or PDF (Pro), and only to the location you pick. It does not open or read any other files of yours.
+**Files you choose:** the app writes a file only when you ask it to export to Excel or PDF (PDF is part of Pro), and only to the location you pick. It does not open or read any other files of yours.
 
 **Network:** the app does not need or use an internet connection. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
