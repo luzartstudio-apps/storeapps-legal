@@ -1,12 +1,12 @@
 # Chalktick — Privacy Policy
 
-_Last updated: November 10, 2026_
+_Last updated: December 31, 2026_
 
 Chalktick ("the app") is a Windows app that shows a large classroom timer and exam countdown clock, for use on a projector or second screen.
 
 **What we collect:** nothing. The app does not collect, store on our servers, transmit or sell personal information. It has no account system, no analytics and no advertising.
 
-**Your data:** the exam subjects and times, lesson and activity names, group names and settings you enter are stored only on your device, in the app's own folder in your Windows user profile (AppData). If you use the Pro features to add a background photo or an alarm sound, the app reads only the file you choose in the standard Open dialog and copies it into that same folder; your original file is never changed. You can remove the photo or sound in the app at any time.
+**Your data:** the exam subjects and times, lesson and activity names, group names, the last few timers you ran (time and title) and settings you enter are stored only on your device, in the app's own folder in your Windows user profile (AppData). If you use the Pro features to add a background photo or an alarm sound, the app reads only the file you choose in the standard Open dialog and copies it into that same folder; your original file is never changed. You can remove the photo or sound in the app at any time.
 
 **Network:** the app does not need an internet connection to work and does not send anything over the network. Purchases of the optional "Pro" upgrade are handled entirely by the Microsoft Store under Microsoft's privacy statement (https://privacy.microsoft.com/privacystatement); we never see your payment details.
 
